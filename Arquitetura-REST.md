@@ -1,5 +1,3 @@
-Arquitetura REST
-
 1 Introdução  
 
 Com o rápido avanço tecnológico principalmente no âmbito de desenvolvimento de sistemas, é facilmente perceptível, o quanto as empresas estão atrás de soluções e estratégias para seus produtos, visando aumentar diversos aspectos positivos dos mesmos, como a escalabilidade, segurança, qualidade, resiliência e agilidade de desenvolvimento. Nesse contexto, a arquitetura REST (Representational State Transfer) surge como uma das principais abordagens para a criação de APIs, facilitando a comunicação entre sistemas de forma padronizada e eficiente. Dessa forma lidando positivamente com todos os aspectos mencionados anteriormente. 
